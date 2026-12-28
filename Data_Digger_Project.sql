@@ -1,6 +1,5 @@
 -- Data Digger - E-Commerce Store Database
 -- MySQL project
--- This file contains table creation, sample data and the required queries.
 
 -- --------------------------------------------------
 -- 1. Create and select database
