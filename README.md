@@ -6,7 +6,6 @@
 <p>
 <img src="https://img.shields.io/badge/Database-MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
 <img src="https://img.shields.io/badge/Project-SQL%20Practice-2E8B57?style=for-the-badge">
-<img src="https://img.shields.io/badge/Level-Beginner-brightgreen?style=for-the-badge">
 </p>
 
 **A simple database project to manage customers, orders, products and order details.**
@@ -99,16 +98,16 @@ Data-Digger/
 ├── Data_Digger_Project.sql
 └── README.md
 ```
-
-## 📚 What I Practised
-
-While making this project, I practised creating tables, defining primary and foreign keys, inserting records, modifying data, filtering results, sorting records and using aggregate functions in MySQL.
-
----
-
 <div align="center">
 
 ### ✨ DATA DIGGER
 **Learning SQL by working with a practical database project.**
 
 </div>
+
+## Author Name
+Prince Shah
+
+## Guided By
+Girish Gondaliya
+
